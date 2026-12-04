@@ -10,6 +10,7 @@
     "dev": "npm run dev:demo --workspace apps/web",
     "dev:full": "concurrently \"npm run start:dev -w apps/api\" \"npm run dev -w apps/web\"",
     "build": "npm run build --workspaces --if-present",
+    "start": "npm run start --workspace apps/web",
     "lint": "npm run lint --workspaces --if-present",
     "test": "npm run test --workspace apps/api",
     "db:generate": "npm run db:generate --workspace apps/api",
