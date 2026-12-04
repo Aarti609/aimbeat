@@ -6,7 +6,7 @@ COPY apps/web/package.json apps/web/package.json
 RUN npm ci
 COPY apps/api apps/api
 COPY apps/api/prisma apps/api/prisma
-RUN npm run db:generate -w apps/api && npm run build -w apps/api
+RUN npm run build -w apps/api
 
 FROM node:22-alpine AS runtime
 WORKDIR /app
